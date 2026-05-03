@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vivaan | Future Founder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Vivaan home">Vivaan</a>
+    <nav aria-label="Main navigation">
+      <a href="#story">Story</a>
+      <a href="#strengths">Strengths</a>
+      <a href="#future">Future</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Vivaan introduction">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Gurugram born. Patna rooted. Founder minded.</p>
+        <h1>Vivaan is just getting started.</h1>
+        <p class="hero-copy">
+          A 9-year-old builder in the making, powered by business dreams, chess strategy,
+          books, maths, sports, and the beat of a future school rock band.
+        </p>
+        <div class="hero-actions" aria-label="Page highlights">
+          <a href="#chapters">Open storybook</a>
+          <a href="#future">See the dream</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="Quick facts">
+        <div>
+          <span>8</span>
+          <p>Age when the founder dream began</p>
+        </div>
+        <div>
+          <span>9</span>
+          <p>Years old and already building forward</p>
+        </div>
+        <div>
+          <span>5</span>
+          <p>Grade journey at Heritage School</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="storybook" id="chapters" aria-label="Vivaan's storybook">
+      <div class="storybook-heading">
+        <div>
+          <p class="section-label">Interactive Story</p>
+          <h2>Flip through the chapters.</h2>
+        </div>
+        <div class="book-controls" aria-label="Storybook controls">
+          <button class="book-button" type="button" data-direction="prev" aria-label="Previous chapter">Back</button>
+          <button class="book-button" type="button" data-direction="next" aria-label="Next chapter">Next</button>
+        </div>
+      </div>
+
+      <div class="book-shell">
+        <div class="book" aria-live="polite">
+          <article class="book-page is-active" data-page="0">
+            <span class="chapter-number">01</span>
+            <h3>Where I Come From</h3>
+            <p class="story-paragraph" tabindex="0">
+              My name is Vivaan. I was born in Gurugram, but my roots trace back to
+              Patna, Bihar, a place that has always been part of my identity through my family.
+            </p>
+            <p class="story-paragraph" tabindex="0">
+              My story begins with both places: the city where I was born and the roots that
+              help me remember where I come from.
+            </p>
+          </article>
+
+          <article class="book-page" data-page="1">
+            <span class="chapter-number">02</span>
+            <h3>The Founder Dream</h3>
+            <p class="story-paragraph" tabindex="0">
+              From a very young age, I was different in one big way: I already knew what I
+              wanted to become.
+            </p>
+            <p class="story-paragraph" tabindex="0">
+              When I was just three years old, I dreamed of becoming a business founder.
+              Even today, at 9 years old, that dream has not changed.
+            </p>
+          </article>
+
+          <article class="book-page" data-page="2">
+            <span class="chapter-number">03</span>
+            <h3>School & Challenges</h3>
+            <p class="story-paragraph" tabindex="0">
+              I have spent most of my life studying at Heritage School, from kindergarten
+              to Grade 5. School has helped me learn and discover my strengths.
+            </p>
+            <p class="story-paragraph" tabindex="0">
+              Writing was one of my biggest struggles, and Hindi was another challenge.
+              I had to put in extra effort, and that effort helped me improve.
+            </p>
+          </article>
+
+          <article class="book-page" data-page="3">
+            <span class="chapter-number">04</span>
+            <h3>Energy in Motion</h3>
+            <p class="story-paragraph" tabindex="0">
+              I have always been energetic, curious, and excited to try things. Sports became
+              a big part of my life.
+            </p>
+            <p class="story-paragraph" tabindex="0">
+              I love football, badminton, swimming, and table tennis. These activities keep
+              me active and teach me discipline and teamwork.
+            </p>
+          </article>
+
+          <article class="book-page" data-page="4">
+            <span class="chapter-number">05</span>
+            <h3>Books, Chess & Maths</h3>
+            <p class="story-paragraph" tabindex="0">
+              I love reading because books take me into different worlds and help me think
+              in new ways.
+            </p>
+            <p class="story-paragraph" tabindex="0">
+              Chess gives me strategy, and mathematics is one of my strongest subjects.
+              Olympiads have made problem-solving challenging and exciting.
+            </p>
+          </article>
+
+          <article class="book-page" data-page="5">
+            <span class="chapter-number">06</span>
+            <h3>The Beat Ahead</h3>
+            <p class="story-paragraph" tabindex="0">
+              I also take drum classes because I want to be in my school's rock band. I have
+              been preparing since a very young age.
+            </p>
+            <p class="story-paragraph" tabindex="0">
+              I am still just getting started. Every challenge makes me stronger, and every
+              new thing I learn brings me closer to the future I want to build.
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <div class="chapter-dots" aria-label="Choose a chapter">
+        <button class="is-active" type="button" data-page-target="0" aria-label="Go to chapter 1"></button>
+        <button type="button" data-page-target="1" aria-label="Go to chapter 2"></button>
+        <button type="button" data-page-target="2" aria-label="Go to chapter 3"></button>
+        <button type="button" data-page-target="3" aria-label="Go to chapter 4"></button>
+        <button type="button" data-page-target="4" aria-label="Go to chapter 5"></button>
+        <button type="button" data-page-target="5" aria-label="Go to chapter 6"></button>
+      </div>
+    </section>
+
+    <section class="strengths" id="strengths">
+      <div class="section-heading">
+        <div class="section-label">What Drives Me</div>
+        <h2>Strategy, movement, rhythm, and imagination.</h2>
+      </div>
+      <div class="strength-grid">
+        <article class="feature feature-large">
+          <span>Maths</span>
+          <h3>Problem-solving feels natural.</h3>
+          <p>
+            Numbers and puzzles are some of my strongest areas, and Olympiads have made
+            maths both challenging and exciting.
+          </p>
+        </article>
+        <article class="feature">
+          <span>Chess</span>
+          <h3>I like thinking ahead.</h3>
+          <p>Chess teaches strategy, patience, and how one smart move can change the game.</p>
+        </article>
+        <article class="feature">
+          <span>Books</span>
+          <h3>Reading opens worlds.</h3>
+          <p>Books help me imagine more, learn faster, and think in new ways.</p>
+        </article>
+        <article class="feature">
+          <span>Sports</span>
+          <h3>I stay active.</h3>
+          <p>Football, badminton, swimming, and table tennis teach discipline and teamwork.</p>
+        </article>
+        <article class="feature">
+          <span>Drums</span>
+          <h3>I am practicing for the band.</h3>
+          <p>Drum classes are helping me prepare for my school's rock band.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="future" id="future">
+      <div class="future-inner">
+        <p class="eyebrow">The Founder Dream</p>
+        <h2>I want to build, create, and make an impact.</h2>
+        <p>
+          I may be young, but my journey is just beginning. Every challenge I face is helping
+          me become stronger, and every new thing I learn brings me one step closer to the
+          future I want to create.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for Vivaan's first GitHub project.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
